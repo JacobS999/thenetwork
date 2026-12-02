@@ -20,6 +20,13 @@
 {"text": "stop messaging me", "label": "stop", "lang": "en"}
 {"text": "stop contacting me", "label": "stop", "lang": "en"}
 {"text": "Stop sending me messages", "label": "stop", "lang": "en"}
+{"text": "Please do not send me any more messages", "label": "stop", "lang": "en"}
+{"text": "Do not send me texts anymore", "label": "stop", "lang": "en"}
+{"text": "Don’t send me messages", "label": "stop", "lang": "en"}
+{"text": "Don't send me any msgs please", "label": "stop", "lang": "en"}
+{"text": "Don't send me the message", "label": "not_stop", "lang": "en"}
+{"text": "Don't send me messages after 8pm", "label": "not_stop", "lang": "en"}
+{"text": "She said don't send me messages", "label": "not_stop", "lang": "en"}
 {"text": "stop sending these texts", "label": "stop", "lang": "en"}
 {"text": "stop the texts", "label": "stop", "lang": "en"}
 {"text": "stop all these messages", "label": "stop", "lang": "en"}

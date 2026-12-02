@@ -941,6 +941,7 @@ const OPT_OUT_EN: RegExp[] = [
   new RegExp(`^${ACCOUNT_REMOVAL_LEAD}(?:(?:forget|wipe) my (?:number|phone number|info|contact|details)|(?:delete|remove) my details)${ACCOUNT_REMOVAL_TAIL}`),
   new RegExp(`\\b(?:don't|do not|dont|pls don't|please don't|never) (?:text|message|contact|msg|sms|write to|email) ${ME}\\b`),
   /^(?:please |pls )?(?:don't|do not|dont|never) (?:ever )?(?:text|message|contact|msg|sms|write to|email) (?:me|us)(?: (?:again|anymore|any more|ever again))?(?: (?:please|pls|thanks|thank you))*$/,
+  /^(?:please |pls )?(?:don't|do not|dont) send me (?:any more |any |more )?(?:texts|messages|msgs)(?: (?:anymore|any more))?(?: (?:please|pls|thanks|thank you))*$/,
   /\bleave me alone\b/,
   /\bwrong number\b/,
   // "remove me", "take me off", "take me off the list" on their own.
